@@ -1,0 +1,33 @@
+---
+title: "Axolo changelog - November 2024"
+date: "2024-11-01"
+tags: ["changelog"]
+draft: false
+summary: "This changelog introduces an analytics dashboard in the Axolo app, support for many GitHub reviews posted at once, GitLab Enterprise improvements and a new setting to auto-assign only onboarded reviewers on GitLab. It also adds the PR link to the channel topic, keeps channel names in sync when a PR is reopened, and fixes reminders and review statuses."
+---
+
+## ✨ NEW:
+
+- New analytics dashboard in the app: Slack messages sent, LGTMs, snoozes, auto-assigned reviewers and more.
+- New GitLab setting to auto-assign only reviewers who are onboarded on Axolo.
+- The PR link is now added to the PR channel topic.
+
+## 🔨 IMPROVEMENT:
+
+- Large GitHub reviews with many comments posted at once are now delivered reliably and in order in Slack.
+- Review comments are now processed through a dedicated queue for better reliability.
+- Better sign-in flow for GitLab Enterprise users.
+- Timeouts from slow GitLab instances are now handled during onboarding.
+- The merge request author is no longer removed from their own channel.
+- Bullet lists from GitHub are now rendered properly in Slack.
+- Channel names are updated when a closed PR is reopened.
+- Axolo no longer re-archives a channel that someone archived and then reopened by hand.
+- Removed the date from the PR view of the Axolo home tab in Slack for a cleaner layout.
+
+## 🐞 FIX:
+
+- Fixed reminders that could be skipped.
+- Fixed the review status displayed in some PR channels.
+- Fixed an error when sending some review comments.
+- Changing a channel topic no longer triggers an Axolo mention notification.
+- Fixed a broken link to the app.

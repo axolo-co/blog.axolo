@@ -1,0 +1,27 @@
+---
+title: "Axolo changelog - January 2025"
+date: "2025-01-01"
+tags: ["changelog"]
+draft: false
+summary: "This changelog lets Axolo offer to create a PR channel when someone shares a PR link in Slack, lets an admin open channels when Slack restricts channel creation, and adds automatic timezone updates and yearly renewal reminders. It also improves CODEOWNERS parsing and fixes timezone and review comment issues."
+---
+
+## ✨ NEW:
+
+- Share a PR link in Slack and Axolo offers to create its PR channel (you can tell it to stop asking).
+- If your Slack workspace restricts channel creation to admins, Axolo can now open PR channels on behalf of an admin.
+- Developers' timezones are now updated automatically from Slack.
+- Yearly plans now get a reminder email before renewal.
+- New button in the app to resubscribe to a paid plan.
+
+## 🔨 IMPROVEMENT:
+
+- CODEOWNERS rules ending with a `/` are now supported.
+- Safer reading of CODEOWNERS files.
+- Only developers onboarded on Axolo can send review comments from Slack.
+- Fewer unnecessary notifications for developers who have not signed in yet.
+
+## 🐞 FIX:
+
+- Fixed reminders sent at the wrong time for some timezones.
+- Fixed an error when sending review comments in some threads.

@@ -1,0 +1,28 @@
+---
+title: "Axolo changelog - August 2026"
+date: "2026-08-01"
+tags: ["changelog"]
+draft: false
+summary: "This changelog brings two-way emoji reaction sync between Slack and GitLab and notifies channels when someone reviews without being requested. Webhooks from GitHub and GitLab are now queued and debounced, closed statuses stick, channel archiving retries on failure, and @mentions inside code blocks are ignored."
+---
+
+## ✨ NEW:
+
+- Emoji reactions are now synced both ways between Slack and GitLab.
+- Reviews from people who were not requested as reviewers are now posted in the PR channel.
+
+## 🔨 IMPROVEMENT:
+
+- GitLab and GitHub webhooks are now processed in background queues for faster, more reliable updates.
+- CI check updates are debounced, so busy pipelines no longer flood PR channels.
+- Stale PRs are refreshed automatically when a webhook was missed.
+- PR channel archiving now retries, with a fallback when the first attempt fails.
+- PR statuses in team channels are refreshed when they get out of date.
+- GitHub deployment statuses are queued for reliability.
+
+## 🐞 FIX:
+
+- `@mentions` inside code blocks and inline code are no longer turned into Slack mentions.
+- Closed PRs no longer flip back to open after a late CI webhook.
+- Fixed the "ready for review" status in some cases.
+- Fixed stale GitLab merge request channels that were not archived.

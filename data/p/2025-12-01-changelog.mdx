@@ -1,0 +1,26 @@
+---
+title: "Axolo changelog - December 2025"
+date: "2025-12-01"
+tags: ["changelog"]
+draft: false
+summary: "This changelog brings a refreshed team channel interface, GitLab comment edits synced to Slack, and a cleaner 'new commit since last approval' message. Axolo now prevents duplicate PR channels with a distributed lock, reduces GitLab API calls and keeps GitHub profiles up to date."
+---
+
+## ✨ NEW:
+
+- Refreshed team channel interface in the app.
+- Edits to GitLab comments are now synced to Slack.
+
+## 🔨 IMPROVEMENT:
+
+- The "I have pushed a new commit since the last approval" message is now sent only once.
+- Fewer GitLab API calls for large organizations.
+- GitHub profile info is now refreshed with the developer's git email.
+- Long review comments are validated before being sent to Slack.
+
+## 🐞 FIX:
+
+- Fixed duplicated PR channels when several events arrive at the same time.
+- Fixed the mergeable status of some PRs.
+- Fixed standups when the organization was missing in the app.
+- Fixed team selection in the app.

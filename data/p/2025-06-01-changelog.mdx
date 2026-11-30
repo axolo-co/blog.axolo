@@ -1,0 +1,30 @@
+---
+title: "Axolo changelog - June 2025"
+date: "2025-06-01"
+tags: ["changelog"]
+draft: false
+summary: "This changelog adds a no-slack-channel label to skip a PR channel, shows when checks are still running in the WIP status, and lets anyone request a standup from the /axolo command. It also improves GitLab teams with inherited members, deployment notifications, Slack rate limits and background jobs, and fixes threads that appeared as issue comments."
+---
+
+## ✨ NEW:
+
+- Add a `noslackchannel` label to a PR or MR and Axolo will not open a channel for it.
+- The WIP status now tells you when CI checks are still running.
+- Request a standup on demand with the `/axolo` command.
+
+## 🔨 IMPROVEMENT:
+
+- GitLab teams now include inherited members from parent groups and subgroups.
+- Clearer deployment notifications in PR channels.
+- Axolo now handles Slack rate limits when syncing large workspaces.
+- Lighter, faster background jobs.
+- Label-only webhook events are now ignored to avoid useless updates.
+- Security fix following a penetration test.
+- Security updates for several dependencies.
+
+## 🐞 FIX:
+
+- Fixed thread replies from Slack that were posted as general comments instead of review replies.
+- Fixed several standup errors.
+- Fixed GitLab subgroups that were not loaded for some organizations.
+- Fixed an issue for some Enterprise organizations.

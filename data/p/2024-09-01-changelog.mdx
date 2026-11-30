@@ -1,0 +1,34 @@
+---
+title: "Axolo changelog - September 2024"
+date: "2024-09-01"
+tags: ["changelog"]
+draft: false
+summary: "This changelog brings GitLab group access tokens and subgroup support, team channels per repository, workspace switching in the app and billing details pulled straight from Stripe. It also improves repository syncing for large organizations and fixes reviewer invitations on draft merge requests, missing repositories and channel names written in Cyrillic."
+---
+
+## ✨ NEW:
+
+- GitLab group access tokens are now supported, alongside personal access tokens.
+- GitLab subgroups are now supported: pick the subgroups Axolo should cover during onboarding.
+- Team channels can now be set per repository, and teams can be selected while selecting repositories.
+- Switch between Slack workspaces directly from the Axolo app.
+- Your plan and subscription details in the app now come straight from Stripe.
+- Axolo now warns admins before a GitLab token expires.
+
+## 🔨 IMPROVEMENT:
+
+- Faster GitLab repository sync for large organizations.
+- Axolo now checks that GitLab webhooks are valid and working after onboarding.
+- Existing merge requests are updated in Axolo when you connect a new GitLab repository.
+- Developer search in the app is faster for large organizations.
+- Slack members who leave your workspace are now removed from Axolo automatically.
+- Better error handling when archiving PR channels.
+- New favicon for the Axolo app.
+
+## 🐞 FIX:
+
+- Reviewers are no longer invited to a PR channel while the merge request is still a draft.
+- Fixed repositories that were sometimes missing from the GitHub repository list.
+- Fixed channel names for PR titles written in the Cyrillic alphabet.
+- Fixed duplicated engineers in some GitLab organizations.
+- Fixed a double request on the onboarding page.
