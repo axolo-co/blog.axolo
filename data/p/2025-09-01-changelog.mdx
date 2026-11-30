@@ -1,0 +1,29 @@
+---
+title: "Axolo changelog - September 2025"
+date: "2025-09-01"
+tags: ["changelog"]
+draft: false
+summary: "This changelog brings redesigned standups in the app, team channels configurable by Slack channel ID, and an option to pause Axolo after a poor NPS answer. It also improves the engineers page with pagination, handles GitHub's new avatar format, removes race conditions on webhooks and fixes approvals after a new commit."
+---
+
+## ✨ NEW:
+
+- Redesigned standup settings in the app.
+- Team channels can now be set by pasting a Slack channel ID.
+- After a low NPS score, admins are offered to pause Axolo instead of uninstalling it.
+
+## 🔨 IMPROVEMENT:
+
+- Paginated engineers page, with a button to refresh app data.
+- Support for GitHub's new avatar image format.
+- Review comments are slightly delayed so they always arrive in the right order.
+- Removed race conditions when GitHub or GitLab send several webhooks at once.
+- Duplicated Slack members are cleaned up automatically.
+- Better PR status for Enterprise organizations.
+
+## 🐞 FIX:
+
+- Fixed the approval state when a commit is pushed right after an approval.
+- Fixed a missing team on team channels.
+- Fixed duplicated PR channels in rare cases.
+- Fixed duplicated entries in the Slack member selector.

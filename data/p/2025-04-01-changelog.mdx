@@ -1,0 +1,32 @@
+---
+title: "Axolo changelog - April 2025"
+date: "2025-04-01"
+tags: ["changelog"]
+draft: false
+summary: "This changelog adds a conflict check whenever main or master is updated, a setting to cap how many reviewers are invited from a team, and an email when Axolo is uninstalled. Reminders now skip reviewers who already approved, CI/CD notifications handle neutral and skipped runs, and dependencies received security updates."
+---
+
+## ✨ NEW:
+
+- Axolo now checks open PRs for conflicts whenever `main` or `master` is updated, on GitHub and GitLab.
+- New setting to cap the number of reviewers invited when a whole team is requested.
+- Admins now receive an email when Axolo is uninstalled from Slack.
+- New tooltips in the app to explain settings.
+
+## 🔨 IMPROVEMENT:
+
+- Reminders no longer ping reviewers who already approved.
+- CI/CD notifications now handle neutral results and ignore skipped runs.
+- Emoji reactions are now written back to GitHub with the developer's own account.
+- GitHub logins with `_` are now recognized in tags.
+- Each repository is shown on its own line in team channel notifications.
+- Team channels no longer get a reviewer reaction on every update.
+- Better merge request status for Enterprise customers.
+- Security updates for several dependencies.
+
+## 🐞 FIX:
+
+- Fixed yearly renewal emails sent several times.
+- Fixed settings when reactivating a plan.
+- Fixed disabled channels on the Business plan.
+- Fixed standup channel selection in the app.

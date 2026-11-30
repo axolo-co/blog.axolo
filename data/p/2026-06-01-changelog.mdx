@@ -1,0 +1,30 @@
+---
+title: "Axolo changelog - June 2026"
+date: "2026-06-01"
+tags: ["changelog"]
+draft: false
+summary: "This changelog lets admins turn PR channels off for specific repositories and invites assignees added after a channel opens. It also syncs Slack comment edits safely, handles GitHub SAML errors, throttles heavy jobs and fixes duplicate review comments, archiving and billing for shared Stripe customers."
+---
+
+## ✨ NEW:
+
+- Turn PR channels off for specific repositories from the app.
+- Assignees added after a PR channel is created are now invited too.
+- The `/axolo` command now accepts team slugs.
+
+## 🔨 IMPROVEMENT:
+
+- Editing a comment in Slack now updates it safely on GitHub and GitLab.
+- Clear message when a comment cannot be posted because of GitHub SAML single sign-on.
+- Lighter GitHub webhook processing.
+- Standup and PR status jobs are throttled to stay fast for everyone.
+- Long comment updates are guarded against provider limits.
+- Security updates for several dependencies.
+
+## 🐞 FIX:
+
+- Fixed duplicated review comments in Slack.
+- Fixed archiving errors that could happen again on the same channel.
+- Fixed payments for organizations sharing one Stripe customer.
+- Fixed user creation when two developers share the same username.
+- Fixed repository toggles for older repositories.

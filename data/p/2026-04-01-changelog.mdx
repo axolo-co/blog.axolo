@@ -1,0 +1,27 @@
+---
+title: "Axolo changelog - April 2026"
+date: "2026-04-01"
+tags: ["changelog"]
+draft: false
+summary: "This changelog adds GitLab Duo support, a setting to stop syncing GitHub and GitLab comments to Slack, and a choice of separator for channel names. It also fixes Graphite comments in Slack, PR statuses and duplicate channel creation, and hardens standups."
+---
+
+## ✨ NEW:
+
+- GitLab Duo is now recognized as a bot.
+- New setting to turn off comment sync from GitHub or GitLab to Slack (contact us to enable it).
+- Choose `_` or `-` as the separator in PR channel names (contact us to enable it).
+
+## 🔨 IMPROVEMENT:
+
+- Comments from Graphite now render properly in Slack.
+- Better team updates for Enterprise organizations.
+- Standups are more robust to deleted channels and missing data.
+- Security updates for several dependencies.
+
+## 🐞 FIX:
+
+- Fixed duplicate Slack channels created for the same PR.
+- Fixed wrong PR statuses in some channels.
+- Fixed missing GitLab organizations on some events.
+- Fixed merge request creators shown in the app.

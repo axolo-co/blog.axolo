@@ -1,0 +1,34 @@
+---
+title: "Axolo changelog - November 2026"
+date: "2026-11-30"
+tags: ["changelog"]
+draft: false
+summary: "This changelog introduces custom review reminder schedules, reminders targeted at pending reviewers only, Slack mentions for reviewers in team channels and early access to opening GitLab merge request channels on reaction. It also preserves GitLab reply threading, mirrors GitLab bot reactions and ships a round of security hardening."
+---
+
+## ✨ NEW:
+
+- Custom review reminder schedules: pick when reminders go out and how many each review request gets. Daily reminders keep working until you save a new schedule.
+- Merge request reminders now only ping reviewers who still have to review.
+- Reviewers can now be tagged with their Slack mention in team channel cards (contact us to enable it).
+- Early access for GitLab: open merge request channels automatically, on an emoji reaction, or never, per repository (contact us to join).
+
+## 🔨 IMPROVEMENT:
+
+- GitLab reply threads now stay threaded in Slack.
+- Emoji reactions from enabled GitLab bots are now mirrored to Slack.
+- Reviewers are refreshed before delayed invitations go out.
+- GitHub webhooks are verified more strictly and stored in a lighter format.
+- Better seat counting for GitHub Enterprise Server organizations.
+- Security hardening: stricter ownership and membership checks across the API, and 151 dependency alerts resolved.
+
+## 🐞 FIX:
+
+- GitLab now asks only the token owner to sign in again, and only after a real authorization error.
+- Fixed a settings change that could fail when analytics were unavailable.
+- Fixed GitLab discussions that could not be read in some cases.
+- Fixed manually assigned GitLab bot status being reset during sync.
+- Fixed GitHub app installations not linked to the right organization.
+- Fixed GitLab namespace onboarding errors.
+- Fixed team channel onboarding with no team selected.
+- Fixed onboarding members not loading after a Git installation.

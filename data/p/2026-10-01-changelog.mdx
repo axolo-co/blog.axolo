@@ -1,0 +1,34 @@
+---
+title: "Axolo changelog - October 2026"
+date: "2026-10-01"
+tags: ["changelog"]
+draft: false
+summary: "This changelog focuses on reliability for GitLab and GitHub: smoother GitLab token refresh and sign-in prompts, re-review requests, reapproval notifications, accurate merge request statuses and no more duplicated channels or comments. It also fixes organization switching, avatars and the first team channel setup."
+---
+
+## ✨ NEW:
+
+- GitHub re-review requests are now handled and notified in the PR channel.
+- GitLab reapproval notifications are refreshed when a merge request is approved again.
+- Admins are told when Axolo could not assign a reviewer on GitLab.
+
+## 🔨 IMPROVEMENT:
+
+- Smoother GitLab token refresh, with sign-in prompts only when they are really needed.
+- GitLab pipeline updates no longer need a token refresh.
+- GitLab players and repositories are refreshed automatically.
+- Slack comments fall back to the Axolo bot when a GitHub token is stale.
+- PR descriptions in Slack are retried with the bot when an update fails.
+- Lighter processing of GitHub check webhooks.
+- Enterprise plans are kept after a Stripe invoice.
+- Fewer false alerts when Slack restricts channel archiving.
+
+## 🐞 FIX:
+
+- Fixed duplicated GitLab merge request channels and duplicated GitLab comment mirrors.
+- Fixed merged and closed GitLab merge requests that kept an open status.
+- Fixed merge request creators on GitLab.
+- Fixed setting up the very first team channel.
+- Fixed avatar refresh and organization switching in the app.
+- Fixed duplicated options in the team channel selector.
+- Fixed channel renames and actions when a Slack channel was missing.
