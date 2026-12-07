@@ -1,7 +1,7 @@
 ---
 title: "The Core Principles of Writing a Clean Code"
 date: "2024-10-31"
-lastmod: "2024-10-31"
+lastmod: "2026-12-07"
 tags: ["code quality", "developer productivity", "code review", "software development"]
 draft: false
 summary: "✅ Master clean code principles. ▶️ Discover writing clean code techniques. ▶️ Learn how to improve code quality with practical clean code examples."
@@ -451,6 +451,19 @@ By adopting a good code review practice, developers can produce code that is eas
 ## Tools and Resources to Help Write Clean Code
 
 Using the right GitHub or [GitLab code review](https://axolo.co/gitlab-slack-integration) tools and resources can make it easier to implement and maintain clean code standards and follow coding best practices. Automation, formatting tools, and version control all contribute to a more efficient workflow, ensuring code quality without excessive manual effort. Leveraging code review tools effectively can help you ensure every line of code adheres to established standards.
+
+### Static and Dynamic Analysis Tools for Code Quality
+
+Clean code is one part of **code quality**: code that is maintainable, reliable, portable, reusable and tested. Analysis tools help you check it on every pull request, before a human reviewer looks at it.
+
+**Static analysis** reads your code without running it, so it is fast and fits in your CI (GitHub Actions, GitLab CI, Jenkins…):
+
+- <NoFollowLink url="https://www.sonarsource.com/products/sonarqube/">**SonarQube**</NoFollowLink>: scans code in many languages, with an open-source and a commercial edition.
+- <NoFollowLink url="https://www.codacy.com/">**Codacy**</NoFollowLink>: checks every pull request before it is merged.
+- <NoFollowLink url="https://www.veracode.com/">**Veracode**</NoFollowLink>: focused on security flaws; thorough but slower, so best as a final check.
+- <NoFollowLink url="https://deepsource.com/">**DeepSource**</NoFollowLink>: automated code review for the languages it supports.
+
+**Dynamic analysis** examines your application while it runs, which exposes problems static analysis cannot see, such as endless recursion or performance bottlenecks. The open-source <NoFollowLink url="https://github.com/analysis-tools-dev/dynamic-analysis">analysis-tools-dev list</NoFollowLink> keeps an up-to-date catalog.
 
 ### Automate Code Reviews with Axolo
 

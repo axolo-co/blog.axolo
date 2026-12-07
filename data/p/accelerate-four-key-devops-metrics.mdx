@@ -1,7 +1,7 @@
 ---
 title: "How to implement the Four Key Accelerate DevOps Metrics in 2024"
 date: "2022-01-27"
-lastmod: "2024-02-26"
+lastmod: "2026-12-07"
 tags: ["software development", "analytics"]
 summary: "Dr. Nicole Forsgren, Jez Humble, and Gene Kim published the results of their years of research developed upon 23 000 datasets from international companies. Startups, enterprises, for-profit, not-for-profit are all part of this panel. "
 image: "/blog/static/images/general/elite_performers.png"
@@ -112,6 +112,19 @@ Best performing team deployments should have less than 15% to create new inciden
 - 16-30%,
 - 16-45%,
 - 46-60%.
+
+#### How to calculate and improve your Change Failure Rate
+
+The formula is simple: **Change Failure Rate = failed changes / total changes deployed × 100**. List every deployment over a period, flag the ones that caused an incident, a rollback or a hotfix, then divide.
+
+A high Change Failure Rate usually comes from the same few causes:
+
+- **Inadequate testing**: test environments that differ from production, low test coverage, or skipped regression tests.
+- **Rushed or large deployments**: big releases are harder to review and to roll back.
+- **Poor communication**: teams not aligned on what ships, and no feedback loop after a release.
+- **Technical debt**: fragile code makes every change riskier.
+
+To bring it down, ship smaller changes more often, automate tests in CI, review every pull request before merge, use feature flags to separate deployment from release, and run a short post-mortem after each failure so the same cause does not come back.
 
 ### Mean Time to Recovery
 

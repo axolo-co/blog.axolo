@@ -22,6 +22,7 @@ export default function Tags({ tags, locale, availableLocales }) {
         title={`${t("headerNavLinks:tags")} - ${siteMetadata.author}`}
         description={t("SEO:tags")}
         availableLocales={availableLocales}
+        noindex
       />{" "}
       <div className="flex flex-col items-start justify-start divide-y divide-gray-200 dark:divide-gray-700 md:mt-24 md:flex-row md:items-center md:justify-center md:space-x-6 md:divide-y-0">
         <div className="space-x-2 pb-8 pt-6 md:space-y-5">

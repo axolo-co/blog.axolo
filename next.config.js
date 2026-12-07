@@ -218,6 +218,77 @@ module.exports = nextTranslate(
           destination: "/blog/p/part-4-how-to-review-code-in-github",
           permanent: true,
         },
+        // SEO prune 2026-12: weak duplicate articles merged into the stronger one
+        {
+          source: "/p/why-the-official-github-slack-integration-is-outdated",
+          destination: "/p/top-5-github-pull-request-slack-integration",
+          permanent: true,
+        },
+        {
+          source: "/blog/p/why-the-official-github-slack-integration-is-outdated",
+          destination: "/blog/p/top-5-github-pull-request-slack-integration",
+          permanent: true,
+        },
+        {
+          source: "/p/pros-and-cons-building-vs-buying-your-github-slack-integration-bot",
+          destination: "/p/create-your-first-github-bot",
+          permanent: true,
+        },
+        {
+          source: "/blog/p/pros-and-cons-building-vs-buying-your-github-slack-integration-bot",
+          destination: "/blog/p/create-your-first-github-bot",
+          permanent: true,
+        },
+        {
+          source: "/p/key-metrics-in-code-collaboration",
+          destination: "/p/key-engineering-metrics-to-elevate-team-performance-and-success",
+          permanent: true,
+        },
+        {
+          source: "/blog/p/key-metrics-in-code-collaboration",
+          destination: "/blog/p/key-engineering-metrics-to-elevate-team-performance-and-success",
+          permanent: true,
+        },
+        {
+          source: "/p/understand-and-improve-change-failure-rate-in-2024",
+          destination: "/p/accelerate-four-key-devops-metrics",
+          permanent: true,
+        },
+        {
+          source: "/blog/p/understand-and-improve-change-failure-rate-in-2024",
+          destination: "/blog/p/accelerate-four-key-devops-metrics",
+          permanent: true,
+        },
+        {
+          source: "/p/what-is-code-quality-in-2023-and-how-to-improve-it",
+          destination: "/p/core-principles-of-writing-clean-code",
+          permanent: true,
+        },
+        {
+          source: "/blog/p/what-is-code-quality-in-2023-and-how-to-improve-it",
+          destination: "/blog/p/core-principles-of-writing-clean-code",
+          permanent: true,
+        },
+        {
+          source: "/p/feature-request-subscribing-to-only-certain-users-teams-resolved",
+          destination: "/p/allow-subscribing-to-new-merged-closed-pr-separately-resolved",
+          permanent: true,
+        },
+        {
+          source: "/blog/p/feature-request-subscribing-to-only-certain-users-teams-resolved",
+          destination: "/blog/p/allow-subscribing-to-new-merged-closed-pr-separately-resolved",
+          permanent: true,
+        },
+        {
+          source: "/p/best-6-tools-to-improve-developer-productivity-in-2022",
+          destination: "/p/developer-productivity",
+          permanent: true,
+        },
+        {
+          source: "/blog/p/best-6-tools-to-improve-developer-productivity-in-2022",
+          destination: "/blog/p/developer-productivity",
+          permanent: true,
+        },
       ]
     },
   })
