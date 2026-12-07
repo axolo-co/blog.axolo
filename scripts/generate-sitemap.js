@@ -4,6 +4,7 @@ const matter = require("gray-matter")
 const prettier = require("prettier")
 const siteMetadata = require("../data/siteMetadata")
 const i18nConfig = require("../i18n.json")
+const { isNoindexPost } = require("../lib/noindex")
 
 ;(async () => {
   const prettierConfig = await prettier.resolveConfig("./.prettierrc.js")
@@ -12,7 +13,8 @@ const i18nConfig = require("../i18n.json")
     "pages/*.tsx",
     "data/p/**/*.mdx",
     "data/p/**/*.md",
-    "public/tags/**/*.xml",
+    // Tag pages are noindex, so neither /tags nor /tags/* is listed
+    "!pages/tags.js",
     "!pages/_*.js",
     "!pages/_*.tsx",
     "!pages/api",
@@ -20,12 +22,13 @@ const i18nConfig = require("../i18n.json")
 
   const { locales, defaultLocale } = i18nConfig
 
-  // Drafts answer 404, so they must not be listed. Posts get their last update date.
+  // Drafts answer 404 and noindex posts are out of Google's index, so neither is listed.
+  // Posts get their last update date.
   const lastmodBySlug = {}
   const publishedPages = pages.filter((page) => {
     if (!page.startsWith("data/")) return true
     const { data } = matter(fs.readFileSync(page, "utf8"))
-    if (data.draft === true) return false
+    if (data.draft === true || isNoindexPost(data)) return false
     const slug = page.replace("data/p/", "").replace(/(\.[a-z]{2})?\.mdx?$/, "")
     const date = data.lastmod || data.date
     if (date && !lastmodBySlug[slug])

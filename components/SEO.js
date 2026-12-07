@@ -2,6 +2,7 @@ import Head from "next/head"
 import { useRouter } from "next/router"
 import siteMetadata from "@/data/siteMetadata"
 import React from "react"
+import { isNoindexPost } from "@/lib/noindex"
 
 const generateLinks = (router, availableLocales) => {
   // Each language version should be canonical for itself
@@ -60,7 +61,15 @@ const generateLinks = (router, availableLocales) => {
 // }
 
 // const CommonSEO = ({ title, description, ogType, ogImage, twImage, canonicalUrl }) => {
-const CommonSEO = ({ title, description, ogType, ogImage, twImage, availableLocales }) => {
+const CommonSEO = ({
+  title,
+  description,
+  ogType,
+  ogImage,
+  twImage,
+  availableLocales,
+  noindex = false,
+}) => {
   const router = useRouter()
 
   // Determine canonical URL based on the same logic as generateLinks
@@ -76,7 +85,7 @@ const CommonSEO = ({ title, description, ogType, ogImage, twImage, availableLoca
   return (
     <Head>
       <title>{title}</title>
-      <meta name="robots" content="follow, index" />
+      <meta name="robots" content={noindex ? "noindex, follow" : "follow, index"} />
       <meta name="description" content={description} />
       <meta property="og:url" content={canonicalUrl} />
       <meta property="og:type" content={ogType} />
@@ -106,7 +115,7 @@ const CommonSEO = ({ title, description, ogType, ogImage, twImage, availableLoca
 }
 
 // export const PageSEO = ({ title, description }) => {
-export const PageSEO = ({ title, description, availableLocales }) => {
+export const PageSEO = ({ title, description, availableLocales, noindex }) => {
   const ogImageUrl = siteMetadata.siteUrl + siteMetadata.socialBanner
   const twImageUrl = siteMetadata.siteUrl + siteMetadata.socialBanner
   return (
@@ -117,11 +126,13 @@ export const PageSEO = ({ title, description, availableLocales }) => {
       ogImage={ogImageUrl}
       twImage={twImageUrl}
       availableLocales={availableLocales}
+      noindex={noindex}
     />
   )
 }
 
 // export const TagSEO = ({ title, description }) => {
+// Tag pages are thin lists of links: kept for navigation, out of Google's index.
 export const TagSEO = ({ title, description, availableLocales }) => {
   const ogImageUrl = siteMetadata.siteUrl + siteMetadata.socialBanner
   const twImageUrl = siteMetadata.siteUrl + siteMetadata.socialBanner
@@ -135,6 +146,7 @@ export const TagSEO = ({ title, description, availableLocales }) => {
         ogImage={ogImageUrl}
         twImage={twImageUrl}
         availableLocales={availableLocales}
+        noindex
       />
       <Head>
         <link
@@ -161,6 +173,7 @@ export const BlogSEO = ({
   bannerImage,
   words,
   tags,
+  noindex,
 }) => {
   const router = useRouter()
   const publishedAt = new Date(date).toISOString()
@@ -254,6 +267,7 @@ export const BlogSEO = ({
         ogImage={featuredImages}
         twImage={twImageUrl}
         availableLocales={availableLocales}
+        noindex={isNoindexPost({ noindex, tags })}
       />
       <Head>
         {date && <meta property="article:published_time" content={publishedAt} />}

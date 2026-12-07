@@ -1,7 +1,7 @@
 ---
 title: "Key Engineering Metrics to Elevate Team Performance and Success"
 date: "2025-01-06"
-lastmod: "2025-01-06"
+lastmod: "2026-12-07"
 tags: ["engineering", "metrics", "performance"]
 draft: false
 summary: "Unlock the key engineering metrics that drive team performance and success. Learn how to measure and optimize productivity, efficiency, and collaboration with Axolo's expert insights."
@@ -195,6 +195,22 @@ Key code review metrics to track:
 - **Defects Found During Reviews**: Helps reduce bugs by catching issues early.
 
 Using **code coverage tools** alongside code review metrics ensures that teams aren’t just reviewing code but also **building code coverage** over time. You can learn more in our dedicated article: **[Types of Code Review:](https://axolo.co/blog/p/types-of-code-reviews-maximizing-your-code-quality) Maximizing Your Code Quality**.
+
+---
+
+### Commit Frequency and Merge Efficiency
+
+How a team collaborates on code shows up in two more signals: how often it commits, and how smoothly approved code lands.
+
+**Commit frequency.** A steady stream of small, atomic commits keeps work visible and reduces merge conflicts. Large, infrequent "big-bang" commits hide defects and overwhelm reviewers. Watch for both extremes: a spike can mean noisy commits, a drought can mean someone is working in a silo. Clear [git commit messages](https://axolo.co/blog/p/git-commit-messages-best-practices-examples) make the history useful when you debug later.
+
+**Merge efficiency** measures how fast and safely approved code reaches the main branch. Track:
+
+- **Merge time**: the delay between approval and merge. More than a day usually means manual gates or flaky tests.
+- **Merge conflict rate**: frequent conflicts point to long-lived branches or missing rebases.
+- **Failed merges and rollbacks**: a high rollback rate often comes from skipped reviews or poor test coverage.
+
+To improve it, keep branches up to date, use feature flags and CI quality gates, protect only the branches that need it, and consider a [merge queue](https://axolo.co/blog/p/streamline-pull-request-with-merge-queue) when many pull requests land on the same branch.
 
 ---
 

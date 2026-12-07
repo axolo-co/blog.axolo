@@ -1,6 +1,7 @@
 ---
 title: "How to create your first GitHub bot to send notifications in Slack"
 date: "2022-07-15"
+lastmod: "2026-12-07"
 tags: ["software development", "code review", "slack"]
 draft: false
 summary: "GitHub bots, sometimes referred to as GitHub Apps, are essentially bots that support the software development process on GitHub. These apps are first-class actors, so they can do just about any task on GitHub - sadly, they won't write code for you (yet). In this article, we will explain how to create a GitHub bots without using any specific language (you should be able to do it even if you work in Java, who knows?) and using the Probot framework on Node.js."
@@ -351,3 +352,14 @@ To set the env variables for this app, the following steps/actions were performe
 6. You can set the LOG_LEVEL to 'json' to easily understand your logs. This is a optionnal feature. You should visite the Probot official page to learn more about logs.
 
 And that's it! New review requests should now send notifications in your Slack workspace. If you have any questions, or some part has became outdated, please reach out to us.
+
+## Build or buy: what a production GitHub Slack bot has to handle
+
+The bot above is a good start for a side project. Before you run it for a whole team, list what it will have to do in production:
+
+1. **Monitor every GitHub event.** Pull requests, comments, code comments, commits, CI/CD runs and GitHub Actions all arrive as webhooks. Axolo, for example, handles more than 150k GitHub and Slack events per day.
+2. **Send readable Slack notifications.** Interactive messages built with the [Slack Block Kit Builder](https://api.slack.com/tools/block-kit-builder) take time to design and keep consistent.
+3. **Manage user authentication.** Each developer must be linked to both their GitHub (or GitLab) and Slack accounts, so that only authorized users get access and nobody is notified of their own actions.
+4. **Maintain the integration.** Slack and GitHub APIs change regularly, and somebody on your team has to keep up.
+
+If your team would rather spend that time on its own product, a ready-made tool like [Axolo](https://axolo.co) covers these four points, with one Slack channel per pull request, reminders and two-way sync between Slack and GitHub.
